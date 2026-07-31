@@ -13,3 +13,5 @@ class DiscountTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+你好呀，有什么问题吗？
+
